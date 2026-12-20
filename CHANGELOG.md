@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## v3.0.4-genesis-profile-schema - 2026-12-20
 
 **Schema: a profile's required fields apply to its genesis only.** The
 published `protocol/satroot1.schema.json` keyed each profile's genesis
