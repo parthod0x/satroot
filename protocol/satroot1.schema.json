@@ -276,11 +276,15 @@
     {
       "if": {
         "properties": {
+          "action": {
+            "const": "genesis"
+          },
           "profile": {
             "const": "SATROOT-STABLE-1"
           }
         },
         "required": [
+          "action",
           "profile"
         ]
       },
@@ -302,11 +306,15 @@
     {
       "if": {
         "properties": {
+          "action": {
+            "const": "genesis"
+          },
           "profile": {
             "const": "SATROOT-MACHINE-1"
           }
         },
         "required": [
+          "action",
           "profile"
         ]
       },
@@ -328,11 +336,15 @@
     {
       "if": {
         "properties": {
+          "action": {
+            "const": "genesis"
+          },
           "profile": {
             "const": "SATROOT-RECEIPT-1"
           }
         },
         "required": [
+          "action",
           "profile"
         ]
       },
@@ -356,11 +368,15 @@
     {
       "if": {
         "properties": {
+          "action": {
+            "const": "genesis"
+          },
           "profile": {
             "const": "SATROOT-IDENTITY-1"
           }
         },
         "required": [
+          "action",
           "profile"
         ]
       },
@@ -383,11 +399,15 @@
     {
       "if": {
         "properties": {
+          "action": {
+            "const": "genesis"
+          },
           "profile": {
             "const": "SATROOT-LICENSE-1"
           }
         },
         "required": [
+          "action",
           "profile"
         ]
       },
@@ -411,11 +431,15 @@
     {
       "if": {
         "properties": {
+          "action": {
+            "const": "genesis"
+          },
           "profile": {
             "const": "SATROOT-EVENT-1"
           }
         },
         "required": [
+          "action",
           "profile"
         ]
       },

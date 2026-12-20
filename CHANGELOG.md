@@ -1,5 +1,20 @@
 # Changelog
 
+## Unreleased
+
+**Schema: a profile's required fields apply to its genesis only.** The
+published `protocol/satroot1.schema.json` keyed each profile's genesis
+requirements on `profile` alone. The engine stamps `profile` on every record
+of a profiled ledger, so `satroot validate` and
+`validate_instance_against_schema` rejected the first transfer, mint or burn
+of every such ledger with "'service_scope' is a required property", while
+replay accepted the same records. The six profile rules now apply only when
+`action` is `genesis`. A profiled genesis still requires every one of its
+fields and still pins its mode. No change to replay, state hashes, signatures
+or the corpus. Regression tests: `tests/test_schema_profile_scope.py`,
+including a real signed machine-credit ledger built by the engine and then
+validated.
+
 ## v3.0.3-plain-wording - 2026-11-01
 
 Wording only: no change to code, replay, state hashes or the corpus. The
